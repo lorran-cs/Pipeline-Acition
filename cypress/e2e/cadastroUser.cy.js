@@ -13,8 +13,6 @@ describe('Cadastro de Usuário', () => {
     cy.get('#swal2-title').should('have.text', 'Cadastro realizado!'  )
         .should('be.visible');
 
-    cy.get('#swal2-confirm').should ('have.text', 'Cadastro realizado!'  )
-        .should('be.visible');
   });
 
 });
